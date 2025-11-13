@@ -8,7 +8,7 @@ import crypto from "crypto"
 
 const app = express()
 app.use(cors({
-  origin: '', // allow your frontend origin
+  origin: 'https://a-blog-app-a.netlify.app', // allow your frontend origin
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true // if using cookies or authentication headers
 }));
